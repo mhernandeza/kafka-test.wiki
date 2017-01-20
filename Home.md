@@ -25,6 +25,7 @@ Producers publish data to topics. The producer can decide to which partition to 
 Consumers usually belong to a **consumer group**. Whenever a topic gets consumed, the records will be consumed in a balanced manner by that consumer group. If the topic *one* has 4 partitions and is consumed by the consumer group *group-one* which contains 4 consumers, then each consumer will get records from each partition. If the group had 2 consumers then each consumer would get records from 2 partitions. 
 
 ---
+###Additional learning resources
 In order to get more details from what was summarized in these notes I recommend the following resources:
 
 1. [Kafka Documentation](https://kafka.apache.org/intro): Basically from where I summarized this little introduction.
@@ -34,5 +35,5 @@ In order to get more details from what was summarized in these notes I recommend
 - [How does Apache Kafka work?](https://www.youtube.com/watch?v=EiWsPd6JDoo) 
 - [Apache Kafka Use Cases](https://www.youtube.com/watch?v=4IqDrNVhtqE)
 
-###Implementing 
+###Implementing your Java Producer and Consumer
 If you followed the quickstart now you have an appropriate environment to implement a Kafka consumer and producer on Java. If you didn't follow it, follow [it](https://kafka.apache.org/quickstart). Remember, Kafka uses Zookeeper to manage it's tasks, so before you run any sort of consumer or producer you first have to be sure you can run both a Zookeeper server and (at least) a kafka server. I recommend running first a single producer on Java, and consuming it from the temrinal. Then, running a consumer on Java, and producing the messages from the terminal. Finally, you might also want to run the overall program contained in [this](https://github.com/mhernandeza/kafka-test) repository which lets you run a producer and a couple of consumers simultaneously.
